@@ -149,6 +149,24 @@ export const skills: SkillList[] = [
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg",
       },
       {
+        title: "Stable-Baselines3",
+        imageSrc:
+          "https://raw.githubusercontent.com/DLR-RM/stable-baselines3/master/docs/_static/img/logo.png",
+      },
+      {
+        title: "Gymnasium",
+        imageSrc: "https://github.com/Farama-Foundation.png",
+      },
+      {
+        title: "YOLOv8",
+        imageSrc: "https://github.com/ultralytics.png",
+      },
+      {
+        title: "Power BI",
+        imageSrc:
+          "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+      },
+      {
         title: "Streamlit",
         imageSrc:
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg",
@@ -182,6 +200,15 @@ export const skills: SkillList[] = [
         title: "Azure OpenAI",
         imageSrc:
           "https://az-icons.com/export/icons/ab7d4a660b7712dc407b9eef4c69f2ef.svg",
+      },
+      {
+        title: "Azure AI Search",
+        imageSrc:
+          "https://github.com/maskati/azure-icons/blob/main/svg/Microsoft_Azure_Search/SearchService.svg?raw=true",
+      },
+      {
+        title: "RAGAS",
+        imageSrc: "https://github.com/explodinggradients.png",
       },
       {
         title: "OpenAI API",
@@ -341,6 +368,11 @@ export const skills: SkillList[] = [
         title: "Azure",
         imageSrc:
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
+      },
+      {
+        title: "Azure DevOps",
+        imageSrc:
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg",
       },
       {
         title: "AWS",
@@ -515,18 +547,18 @@ export const careerItems: CareerItem[] = [
     company: "Plain Concepts S.L.",
     period: "2024 - Present",
     description:
-      "Developing AI solutions for clients, focusing on LLMs and Machine Learning.",
+      "Building Generative AI solutions on Azure for enterprise clients: RAG applications with Azure OpenAI, Azure AI Search and LangChain, evaluated with RAGAS; LLM-powered email automation (classification, semantic analysis and AI-assisted responses); and deployments with Docker, Azure DevOps and infrastructure as code.",
     skills: [
       "Python",
-      "Data Science",
-      "Machine Learning",
-      "Deep Learning",
-      "Keras",
+      "Generative AI",
+      "LLMs",
+      "RAG",
+      "Azure OpenAI",
+      "Azure AI Search",
       "LangChain",
-      "OpenAI API",
-      "TensorFlow",
+      "RAGAS",
       "Docker",
-      "Azure",
+      "Azure DevOps",
     ],
     type: "work",
   },
