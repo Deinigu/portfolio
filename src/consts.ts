@@ -574,14 +574,17 @@ export const careerItems: CareerItem[] = [
     company: "Plain Concepts S.L.",
     period: "2024 - Present",
     description:
-      "Designing and deploying production Generative AI on Google Cloud and Azure: GenAI agents with Vertex AI and Gemini, RAG systems on Azure OpenAI and Azure AI Search (also as Copilot Studio multi-agent flows), LLM evaluation frameworks that gate releases in CI/CD, data pipelines with Prefect and BigQuery, a CatBoost sales forecasting model and an audio-to-sheet-music deep learning MVP. Agents reach end users through Microsoft Teams.",
+      "Designing and deploying production Generative AI in Python on Google Cloud and Azure: GenAI agents for beauty and fashion clients with Google ADK, Vertex AI and Gemini; RAG systems with LangChain, Azure AI Foundry, Azure OpenAI and Azure AI Search (also as Copilot Studio multi-agent flows); LLM evaluation frameworks with DeepEval and RAGAS that gate releases in CI/CD; data pipelines with Prefect and BigQuery; LLM email automation (classification, extraction and reply drafting); a CatBoost sales forecasting model; and an audio-to-sheet-music deep learning MVP. Agents reach end users through Microsoft Teams.",
     skills: [
       "Python",
       "Generative AI",
       "AI Agents",
       "RAG",
       "LLM Evaluation",
+      "Google ADK",
       "Vertex AI",
+      "LangChain",
+      "Azure AI Foundry",
       "Azure OpenAI",
       "Azure AI Search",
       "DeepEval",
