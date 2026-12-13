@@ -149,6 +149,10 @@ export const skills: SkillList[] = [
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg",
       },
       {
+        title: "CatBoost",
+        imageSrc: "https://github.com/catboost.png",
+      },
+      {
         title: "Stable-Baselines3",
         imageSrc:
           "https://raw.githubusercontent.com/DLR-RM/stable-baselines3/master/docs/_static/img/logo.png",
@@ -209,6 +213,24 @@ export const skills: SkillList[] = [
       {
         title: "RAGAS",
         imageSrc: "https://github.com/explodinggradients.png",
+      },
+      {
+        title: "DeepEval",
+        imageSrc: "https://github.com/confident-ai.png",
+      },
+      {
+        title: "Vertex AI",
+        imageSrc:
+          "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg",
+      },
+      {
+        title: "Copilot Studio",
+        imageSrc:
+          "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/copilot-color.svg",
+      },
+      {
+        title: "Prefect",
+        imageSrc: "https://github.com/PrefectHQ.png",
       },
       {
         title: "OpenAI API",
@@ -293,6 +315,11 @@ export const skills: SkillList[] = [
         title: "Microsoft SQL",
         imageSrc:
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+      },
+      {
+        title: "BigQuery",
+        imageSrc:
+          "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg",
       },
       {
         title: "ChromaDB",
@@ -547,18 +574,22 @@ export const careerItems: CareerItem[] = [
     company: "Plain Concepts S.L.",
     period: "2024 - Present",
     description:
-      "Building Generative AI solutions on Azure for enterprise clients: RAG applications with Azure OpenAI, Azure AI Search and LangChain, evaluated with RAGAS; LLM-powered email automation (classification, semantic analysis and AI-assisted responses); and deployments with Docker, Azure DevOps and infrastructure as code.",
+      "Designing and deploying production Generative AI on Google Cloud and Azure: GenAI agents with Vertex AI and Gemini, RAG systems on Azure OpenAI and Azure AI Search (also as Copilot Studio multi-agent flows), LLM evaluation frameworks that gate releases in CI/CD, data pipelines with Prefect and BigQuery, a CatBoost sales forecasting model and an audio-to-sheet-music deep learning MVP. Agents reach end users through Microsoft Teams.",
     skills: [
       "Python",
       "Generative AI",
-      "LLMs",
+      "AI Agents",
       "RAG",
+      "LLM Evaluation",
+      "Vertex AI",
       "Azure OpenAI",
       "Azure AI Search",
-      "LangChain",
-      "RAGAS",
+      "DeepEval",
+      "BigQuery",
+      "Prefect",
+      "CatBoost",
       "Docker",
-      "Azure DevOps",
+      "CI/CD",
     ],
     type: "work",
   },
