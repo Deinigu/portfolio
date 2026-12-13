@@ -149,6 +149,28 @@ export const skills: SkillList[] = [
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg",
       },
       {
+        title: "CatBoost",
+        imageSrc: "https://github.com/catboost.png",
+      },
+      {
+        title: "Stable-Baselines3",
+        imageSrc:
+          "https://raw.githubusercontent.com/DLR-RM/stable-baselines3/master/docs/_static/img/logo.png",
+      },
+      {
+        title: "Gymnasium",
+        imageSrc: "https://github.com/Farama-Foundation.png",
+      },
+      {
+        title: "YOLOv8",
+        imageSrc: "https://github.com/ultralytics.png",
+      },
+      {
+        title: "Power BI",
+        imageSrc:
+          "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+      },
+      {
         title: "Streamlit",
         imageSrc:
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg",
@@ -182,6 +204,33 @@ export const skills: SkillList[] = [
         title: "Azure OpenAI",
         imageSrc:
           "https://az-icons.com/export/icons/ab7d4a660b7712dc407b9eef4c69f2ef.svg",
+      },
+      {
+        title: "Azure AI Search",
+        imageSrc:
+          "https://github.com/maskati/azure-icons/blob/main/svg/Microsoft_Azure_Search/SearchService.svg?raw=true",
+      },
+      {
+        title: "RAGAS",
+        imageSrc: "https://github.com/explodinggradients.png",
+      },
+      {
+        title: "DeepEval",
+        imageSrc: "https://github.com/confident-ai.png",
+      },
+      {
+        title: "Vertex AI",
+        imageSrc:
+          "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg",
+      },
+      {
+        title: "Copilot Studio",
+        imageSrc:
+          "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/copilot-color.svg",
+      },
+      {
+        title: "Prefect",
+        imageSrc: "https://github.com/PrefectHQ.png",
       },
       {
         title: "OpenAI API",
@@ -268,6 +317,11 @@ export const skills: SkillList[] = [
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
       },
       {
+        title: "BigQuery",
+        imageSrc:
+          "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlebigquery.svg",
+      },
+      {
         title: "ChromaDB",
         imageSrc:
           "https://weav.ai/hs-fs/hubfs/chroma-logo-FB287847E7-seeklogo.com.png?width=300&height=192&name=chroma-logo-FB287847E7-seeklogo.com.png",
@@ -341,6 +395,11 @@ export const skills: SkillList[] = [
         title: "Azure",
         imageSrc:
           "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
+      },
+      {
+        title: "Azure DevOps",
+        imageSrc:
+          "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg",
       },
       {
         title: "AWS",
@@ -515,18 +574,25 @@ export const careerItems: CareerItem[] = [
     company: "Plain Concepts S.L.",
     period: "2024 - Present",
     description:
-      "Developing AI solutions for clients, focusing on LLMs and Machine Learning.",
+      "Designing and deploying production Generative AI in Python on Google Cloud and Azure: GenAI agents for beauty and fashion clients with Google ADK, Vertex AI and Gemini; RAG systems with LangChain, Azure AI Foundry, Azure OpenAI and Azure AI Search (also as Copilot Studio multi-agent flows for an engineering firm); LLM evaluation frameworks with DeepEval and RAGAS that gate releases in CI/CD; data pipelines with Prefect and BigQuery; LLM email automation for a food and beverage client (classification, extraction and reply drafting); a CatBoost sales forecasting model; and an audio-to-sheet-music deep learning MVP. Agents reach end users through Microsoft Teams.",
     skills: [
       "Python",
-      "Data Science",
-      "Machine Learning",
-      "Deep Learning",
-      "Keras",
+      "Generative AI",
+      "AI Agents",
+      "RAG",
+      "LLM Evaluation",
+      "Google ADK",
+      "Vertex AI",
       "LangChain",
-      "OpenAI API",
-      "TensorFlow",
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "DeepEval",
+      "BigQuery",
+      "Prefect",
+      "CatBoost",
       "Docker",
-      "Azure",
+      "CI/CD",
     ],
     type: "work",
   },
@@ -535,11 +601,12 @@ export const careerItems: CareerItem[] = [
     company: "Avanade Spain",
     period: "2024",
     description:
-      "This was my practice period at university, where I worked on various projects related to web development and data analysis.",
+      "My university internship, working on web development and data projects: managing Microsoft SQL Server databases with Entity Framework and LINQ, building web features with JavaScript and TypeScript, and creating interactive Power BI reports for data analysis.",
     skills: [
       "Web Development",
       "Data Analysis",
-      "SQL",
+      "SQL Server",
+      "Entity Framework",
       "C#",
       "Azure",
       "Power BI",
