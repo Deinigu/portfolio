@@ -567,11 +567,12 @@ export const careerItems: CareerItem[] = [
     company: "Avanade Spain",
     period: "2024",
     description:
-      "This was my practice period at university, where I worked on various projects related to web development and data analysis.",
+      "My university internship, working on web development and data projects: managing Microsoft SQL Server databases with Entity Framework and LINQ, building web features with JavaScript and TypeScript, and creating interactive Power BI reports for data analysis.",
     skills: [
       "Web Development",
       "Data Analysis",
-      "SQL",
+      "SQL Server",
+      "Entity Framework",
       "C#",
       "Azure",
       "Power BI",
